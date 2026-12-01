@@ -1,0 +1,147 @@
+{
+ "v": 1,
+ "template": "atlas",
+ "info": {
+  "nameKo": "강다은",
+  "nameEn": "Kang, Da-Eun",
+  "email": "daeun-1329@naver.com",
+  "insta": "_dn.space",
+  "school": "호서대학교 실내디자인학과",
+  "titleKo": "길 위에 피어난 머무름",
+  "titleEn": "Where Paths Become Places",
+  "subtitle": "수정1동 골목 위에 걷고 쉬고 만나는 공간을 더하다.",
+  "concept": "퇴적(堆積) | Sedimentation\n\n도시의 틈새에 공간을 축적하고, 그 안에 행위와 관계가 쌓이다.",
+  "keywords": [
+   "퇴적(Sedimentation)",
+   "가변성(Flexibility)",
+   "연결(Connectivity)"
+  ],
+  "desc": "도시는 이미 수많은 공간으로 채워져 있지만, 사람들에게 필요한 공간은 여전히 부족하다. 본 프로젝트는 도시의 틈새에 주목하여 지역의 환경과 필요에 따라 유연하게 변화하는 8m × 8m 모듈형 공간 시스템을 제안한다. 핵심 콘셉트인 ‘퇴적’은 기존 도시 위에 공간이 쌓이는 물리적 퇴적, 이동과 머무름이 축적되는 행위의 퇴적, 반복되는 마주침이 유대로 발전하는 관계의 퇴적으로 전개된다.\n\n프로토타입 대상지인 부산 수정1동에서는 경사지와 빈집, 부족한 생활 인프라라는 지역적 조건을 바탕으로 주민들의 일상과 교류를 위한 공간을 계획하였다. 필요에 의해 방문하는 가변형 생활 플랫폼을 시작으로, 마주 보는 좌석의 커뮤니티 공간, 좌식과 입식이 공존하는 열린 도서실, 단차를 따라 이어지는 주민 공유 공간을 구성하였다. 또한 기존 빈집을 재생하여 주민들의 활동 영역을 확장하였다. 이러한 공간적 흐름은 일상적 방문에서 마주침과 공존을 거쳐 지속적인 관계로 이어지도록 유도한다.\n\n모듈은 다양한 도시에 적용될 수 있지만, 그 안에 쌓이는 일상은 장소마다 다르다. 도시의 틈에 공간을 쌓고, 그 안에 시간을 쌓아 관계를 피우는 것이 본 프로젝트의 지향점이다.",
+  "loc": "부산 수정 1동",
+  "program": "모듈형 생활·커뮤니티 복합공간",
+  "area": "7,488㎡",
+  "year": "2026",
+  "positioning": "“공간을 매개로 관계를 설계하는 디자이너를 지향합니다.”",
+  "about": "공간을 매개로 관계를 설계하는 디자이너를 지향합니다.\n\n저는 공간의 형태와 아름다움뿐만 아니라, 그 안에서 형성되는 다양한 관계에 관심이 있습니다. 사람과 사람, 사람과 공간, 브랜드와 사용자 사이에서 공간이 어떠한 역할을 할 수 있는지 고민합니다.\n\n공간을 경험하는 사람의 시선과 움직임, 심리와 행위를 세심하게 관찰하고, 이를 바탕으로 공간이 담고 있는 가치와 의도가 사용자에게 자연스럽게 전달되는 디자인을 추구합니다.\n\n단순히 아름다운 공간을 만드는 것을 넘어, 서로 다른 주체를 연결하고 의미 있는 경험과 지속적인 관계를 만들어 갈 수 있는 디자이너로 성장하고자 합니다.",
+  "youtube": "https://youtu.be/XohNgrkYDW8",
+  "github": "daeun-1329",
+  "repoMode": "user",
+  "repo": "portfolio"
+ },
+ "brand": {
+  "c1": "#2B2A28",
+  "c2": "#D9D4CC",
+  "c3": "#B5532F",
+  "font": "classic",
+  "bg": "default"
+ },
+ "motion": {
+  "intro": "none",
+  "reveal": "none",
+  "image": "none",
+  "progress": true,
+  "marquee": false,
+  "cursor": true
+ },
+ "sections": {
+  "concept": true,
+  "video": true,
+  "gallery": true,
+  "process": true,
+  "drawing": true,
+  "panel": true,
+  "about": true
+ },
+ "images": [
+  {
+   "out": "01-hero.jpg",
+   "name": "웹페이지용.png",
+   "cat": "hero",
+   "caption": "",
+   "w": 2400,
+   "h": 1559
+  },
+  {
+   "out": "02-render.jpg",
+   "name": "강다은_보고서-01.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 401
+  },
+  {
+   "out": "03-render.jpg",
+   "name": "강다은_보고서-02.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1697
+  },
+  {
+   "out": "04-render.jpg",
+   "name": "아이소졸작.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1697
+  },
+  {
+   "out": "05-render.jpg",
+   "name": "강다은_보고서-04.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1697
+  },
+  {
+   "out": "06-render.jpg",
+   "name": "강다은_보고서-05.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1697
+  },
+  {
+   "out": "07-render.jpg",
+   "name": "강다은_보고서-06.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1697
+  },
+  {
+   "out": "08-render.jpg",
+   "name": "강다은_보고서-07.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1697
+  },
+  {
+   "out": "09-render.jpg",
+   "name": "강다은_보고서-08.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1697
+  },
+  {
+   "out": "10-render.jpg",
+   "name": "강다은_보고서-09.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1697
+  },
+  {
+   "out": "11-render.jpg",
+   "name": "강다은_보고서-10.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1697
+  }
+ ],
+ "videos": [],
+ "savedAt": "2026-12-01T17:28:29.518Z"
+}
